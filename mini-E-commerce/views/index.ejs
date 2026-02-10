@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QuickCart | Online Shopping Simplified</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+ <%- include("partials/navbar") %>
+
+
+  <header class="hero">
+    <h1>Welcome to <span>QuickCart</span></h1>
+    <p>Your one-stop shop for affordable tech essentials.</p>
+  </header>
+
+  <section class="product-section">
+    <h2>🛒 Available Products</h2>
+    <p>Select items you’d like to buy and click “View Cart”.</p>
+
+    <form action="/cart" method="POST" class="products">
+      <% products.forEach(p => { %>
+        <div class="product">
+          <img src="<%= p.img %>" alt="<%= p.name %>">
+          <h3><%= p.name %></h3>
+          <p class="price">₹<%= p.price %></p>
+          <label>
+            <input type="checkbox" name="items" value="<%= p.id %>"> Add to Cart
+          </label>
+        </div>
+      <% }) %>
+      <button type="submit" class="cart-btn">View Cart</button>
+    </form>
+    
+  </section>
+
+  <footer>
+    <p>© 2025 QuickCart. All rights reserved.</p>
+  </footer>
+</body>
+</html>

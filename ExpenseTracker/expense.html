@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="Stylesheet" href="expense.css">
+</head>
+<body>
+    <h1>EXPENSE TRACKER</h1>
+    <div class="ExpenseContainer">
+    <input class="totalCash" placeholder="Enter your Amount">
+    <button class="submitBtn" onclick="showAmount()">Submit</button>
+    <p class="displayAmount"></p>      
+    </div>
+    <div class="addExpenseSection" style="display: none;">
+      <h3>Add Expense</h3>
+      <input class="expenseName" placeholder="Expense Name">
+      <input class="expenseAmount" placeholder="Expense Amount" type="number">
+      <button class="addBtn" onclick="addExpense()">Add</button>
+    </div>
+    <div class="expenseList"></div>
+  </div>
+    <script src="expense.js"></script>
+</body>
+</html>

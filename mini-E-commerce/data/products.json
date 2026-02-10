@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Lenovo IdeaPad Laptop",
+    "price": 48000,
+    "description": "Powerful performance with 8GB RAM and 512GB SSD. Perfect for students and professionals.",
+    "img": "/images/laptop.jpg",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy Smartphone",
+    "price": 25000,
+    "description": "Sleek design with a brilliant AMOLED display and long-lasting battery life.",
+    "img": "/images/phone.jpg",
+    "category": "Mobiles"
+  },
+  {
+    "id": 3,
+    "name": "Sony Wireless Headphones",
+    "price": 3500,
+    "description": "Experience immersive sound and noise cancellation with Bluetooth 5.0.",
+    "img": "/images/headphones.jpg",
+    "category": "Accessories"
+  },
+  {
+    "id": 4,
+    "name": "Apple iPad 9th Gen",
+    "price": 32000,
+    "description": "Retina display, A13 Bionic chip, and 10-hour battery life for productivity on the go.",
+    "img": "/images/ipad.jpg",
+    "category": "Tablets"
+  },
+  {
+    "id": 5,
+    "name": "HP Laser Printer",
+    "price": 11000,
+    "description": "Fast, reliable, and wireless — ideal for home and office printing needs.",
+    "img": "/images/printer.jpg",
+    "category": "Office Devices"
+  },
+  {
+    "id": 6,
+    "name": "Logitech Wireless Mouse",
+    "price": 899,
+    "description": "Ergonomic design with smooth tracking and long battery life.",
+    "img": "/images/mouse.jpg",
+    "category": "Accessories"
+  }
+]

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Short Story Generator</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📖 Short Story Generator</h1>
+
+    <input id="word1" placeholder="Enter word 1">
+    <input id="word2" placeholder="Enter word 2">
+    <input id="word3" placeholder="Enter word 3">
+
+    <button onclick="generateStory()">Generate Story</button>
+
+    <div id="storyBox" class="story hidden">
+        <p id="storyText"></p>
+        <button onclick="saveStory()">💾 Save</button>
+        <button onclick="toggleFavorite()">⭐ Favorite</button>
+    </div>
+
+    <h3>📚 Saved Stories</h3>
+    <ul id="storyList"></ul>
+</div>
+
+<script src="./index.js"></script>
+</body>
+</html>

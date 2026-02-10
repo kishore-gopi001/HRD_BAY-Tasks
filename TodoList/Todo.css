@@ -1,0 +1,49 @@
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f0;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  transition: transform 0.2s;
+}
+.todoInput{
+    margin-bottom: 50px;
+    
+    
+}
+.todoinput{
+    margin-right: 30px;
+    border-style:solid;
+    height: 30px;
+}
+.todoSubmit{
+    height: 30px;
+    width: 70px;
+    border-radius: 5px;
+    background-color: rgb(11, 231, 11);
+}
+
+.deleteBtn{
+    background-color: red;
+    border-radius: 5px;
+}
+
+body {
+  height: 100vh; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  background-color: #f9fafb; 
+  margin: 0; 
+  font-family: Arial, sans-serif
+}
+.TodoContainer {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+}

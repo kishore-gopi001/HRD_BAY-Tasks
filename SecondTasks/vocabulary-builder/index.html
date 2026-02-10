@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vocabulary Builder</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📘 Vocabulary Builder</h1>
+
+    <input id="wordInput" placeholder="Enter a new word" />
+    <button onclick="addWord()">Add Word</button>
+
+    <div id="wordCard" class="card hidden">
+        <h2 id="wordTitle"></h2>
+        <p><b>Meaning:</b> <span id="meaning"></span></p>
+        <p><b>Synonyms:</b> <span id="synonyms"></span></p>
+        <p><b>Sentence:</b> <span id="sentence"></span></p>
+
+        <button onclick="favoriteWord()">⭐ Favorite</button>
+        <button onclick="startQuiz()">🧠 Quiz</button>
+    </div>
+
+    <div id="quiz" class="card hidden">
+        <p id="quizQuestion"></p>
+        <input id="quizAnswer" placeholder="Your answer" />
+        <button onclick="checkAnswer()">Submit</button>
+        <p id="quizResult"></p>
+    </div>
+
+    <h3>⭐ Favorites</h3>
+    <ul id="favorites"></ul>
+</div>
+
+<script src="./index.js"></script>
+</body>
+</html>
